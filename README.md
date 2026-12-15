@@ -8,7 +8,7 @@ This repository contains my Python programming assignments completed as part of 
 accuknox-ai-security-assignment/
 │
 ├── Assignment_1/
-│   ├── api_books.py
+│   ├── task1_api_books.py
 │   ├── task2_student_scores.py
 │   ├── task3_csv_to_sqlite.py
 │   └── users.csv
